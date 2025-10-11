@@ -12,6 +12,8 @@
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
+  <img src="https://images.icon-icons.com/2415/PNG/512/mysql_plain_wordmark_logo_icon_146415.png" title="MySQL" alt="MySQL" width="40" height="40"/>&nbsp;
+  <img src="https://images.icon-icons.com/2415/PNG/512/mongodb_original_wordmark_logo_icon_146425.png" title="MongoDB" alt="MongoDB" width="40" height="40"/>&nbsp;
 </p>
 
 

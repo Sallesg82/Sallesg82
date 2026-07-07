@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Linux_Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/SSH-000000?style=for-the-badge&logo=openssh&logoColor=white" alt="SSH">
+  <img src="https://img.shields.io/badge/Linux_Mint-9CF?style=for-the-badge&logo=linux-mint&logoColor=white" alt="Linux Mint">
 </p>
 
 #### 🤖 Automação, No-Code & Desenvolvimento
@@ -50,6 +50,6 @@
 ### 📊 Estatísticas do GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sallesg82&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Sallesg82" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sallesg82&layout=compact&theme=dark" alt="Linguagens mais utilizadas por Sallesg82" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Sallesg82&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sallesg82&layout=compact&theme=dark" alt="Linguagens mais utilizadas" height="180" />
 </p>

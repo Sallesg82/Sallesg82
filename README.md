@@ -21,7 +21,7 @@
 
 <div align="center">
 
-[ `Sobre mim` ](#-sobre-mim) · [ `O que faço` ](#-o-que-faço) · [ `Projetos` ](#-projetos-que-representam-meu-trabalho) · [ `Tecnologias` ](#-tecnologias-com-as-quais-trabalho) · [ `Dashboard` ](#-atividade-no-github) · [ `Formação` ](#-formação-e-certificações) · [ `Contato` ](#-vamos-conversar)
+[ `Sobre mim` ](#-sobre-mim) · [ `O que faço` ](#-o-que-faço) · [ `Projetos` ](#-projetos-que-representam-meu-trabalho) · [ `Tecnologias` ](#-tecnologias-com-as-quais-trabalho) · [ `Painel interativo` ](#-painel-interativo-de-competências) · [ `Formação` ](#-formação-e-certificações) · [ `Contato` ](#-vamos-conversar)
 
 </div>
 
@@ -32,16 +32,6 @@ Olá! Sou o Davi, profissional de tecnologia formado em **Ciência de Dados**, c
 Gosto de entender como um processo funciona, identificar gargalos e conectar as ferramentas certas para resolver problemas reais. Tenho interesse especial por soluções que aproximam **automação, inteligência artificial e dados** — desde workflows no n8n até integrações entre APIs e bancos de dados.
 
 Minha vivência inclui sustentação de plataforma SaaS em produção, automação de atendimento com IA, integração entre sistemas de chamados, desenvolvimento e manutenção de scripts Python, consultas SQL e administração de ambientes Docker em Linux. Busco construir soluções claras, rastreáveis e que possam ser mantidas com segurança.
-
-<div align="center">
-
-| ⚡ **~40%** | ⏱️ **< 15s** | 🔁 **100%** |
-|:---:|:---:|:---:|
-| Redução no tempo de triagem inicial | Tempo para primeira resposta automatizada | Das etapas de abertura e atualização de chamados automatizadas no escopo implementado |
-
-<sub>Resultados obtidos em atividades profissionais. Os detalhes de implementação e os sistemas da organização são confidenciais.</sub>
-
-</div>
 
 ## 🧭 O que faço
 
@@ -148,24 +138,99 @@ Meta API (WhatsApp Business e Instagram) · WAHA · GLPI · Google Workspace API
 
 </details>
 
-## 📊 Atividade no GitHub
+## 🧭 Painel interativo de competências
+
+Um resumo visual das áreas em que atuo. **Abra cada painel** para conhecer o tipo de trabalho, as tecnologias relacionadas e onde encontrar exemplos ou contexto da experiência.
 
 <div align="center">
 
 <a href="https://github.com/Sallesg82">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Sallesg82&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas públicas do GitHub de Davi Salles">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Sallesg82&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Resumo das estatísticas públicas do GitHub de Davi Salles">
 </a>
 <a href="https://github.com/Sallesg82?tab=repositories">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sallesg82&layout=donut&langs_count=6&theme=tokyonight&hide_border=true" alt="Distribuição de linguagens nos repositórios públicos">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sallesg82&layout=donut&langs_count=6&theme=tokyonight&hide_border=true" alt="Distribuição de linguagens nos repositórios públicos">
 </a>
 
-<a href="https://github.com/Sallesg82">
-  <img height="180" src="https://streak-stats.demolab.com?user=Sallesg82&theme=tokyonight&hide_border=true" alt="Sequência de contribuições no GitHub">
-</a>
+</div>
 
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sallesg82&theme=tokyo-night&area=true&hide_border=true&custom_title=Atividade%20recente%20no%20GitHub" alt="Gráfico de atividade recente no GitHub">
-</a>
+<details>
+<summary><strong>⚙️ Automação de processos e agentes de IA</strong> · n8n, Typebot, OpenAI API e Claude API</summary>
+
+**Como atuo:** desenho e mantenho workflows para receber eventos, validar informações, aplicar regras de negócio, chamar serviços externos e encaminhar resultados. Também trabalho com fluxos de atendimento, classificação de solicitações e apoio de modelos de linguagem.
+
+**Tecnologias relacionadas:**
+
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+<img src="https://img.shields.io/badge/Typebot-5B5BD6?style=flat-square" alt="Typebot">
+<img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API">
+<img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square" alt="Claude API">
+
+**Para explorar:** [N8N-workflows](https://github.com/Sallesg82/N8N-workflows) — exemplos e estudos demonstrativos, separados de ambientes empresariais.
+
+</details>
+
+<details>
+<summary><strong>🔗 Integrações e análise de sistemas</strong> · APIs REST, Webhooks, JSON e integrações de plataformas</summary>
+
+**Como atuo:** conecto aplicações e serviços para sincronizar dados, automatizar etapas operacionais e reduzir atividades manuais. Minha experiência inclui integração bidirecional com GLPI, serviços do Google Workspace e plataformas de atendimento, além de suporte e sustentação N2/N3.
+
+**Tecnologias relacionadas:**
+
+<img src="https://img.shields.io/badge/REST%20API-2563EB?style=flat-square" alt="REST API">
+<img src="https://img.shields.io/badge/Webhooks-0F766E?style=flat-square" alt="Webhooks">
+<img src="https://img.shields.io/badge/JSON-333333?style=flat-square&logo=json&logoColor=white" alt="JSON">
+<img src="https://img.shields.io/badge/GLPI-2C5D87?style=flat-square" alt="GLPI">
+<img src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat-square&logo=googleworkspace&logoColor=white" alt="Google Workspace">
+
+**Para explorar:** [N8N-workflows](https://github.com/Sallesg82/N8N-workflows) — padrões públicos de integração com dados fictícios. As integrações empresariais permanecem privadas.
+
+</details>
+
+<details>
+<summary><strong>🐍 Backend Python, bancos de dados e dados</strong> · Python, SQL, PostgreSQL e MySQL</summary>
+
+**Como atuo:** desenvolvo e refatoro scripts em Python, realizo consultas SQL e trabalho com persistência, validação, auditoria e organização de informações. Também tenho contato com MongoDB, Power BI, Google Sheets e Excel em atividades de dados e relatórios.
+
+**Tecnologias relacionadas:**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
+
+**Para explorar:** [BeautyFlow — Gestão de Serviços](https://github.com/Sallesg82/Extensao_universitaria_Manicure), projeto de extensão com backend Python e PostgreSQL.
+
+</details>
+
+<details>
+<summary><strong>🛠️ Infraestrutura, sustentação e qualidade</strong> · Docker, Linux, VPS e Git</summary>
+
+**Como atuo:** apoio a operação de aplicações e serviços em ambientes Linux, com containers Docker, servidores VPS, investigação de falhas, testes, manutenção preventiva/corretiva e versionamento com Git.
+
+**Tecnologias relacionadas:**
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/Portainer-13BEF9?style=flat-square&logo=portainer&logoColor=white" alt="Portainer">
+
+**Contexto:** experiência com ambientes de produção e sustentação de sistemas. Este README não expõe configurações, códigos ou detalhes internos de infraestrutura empresarial.
+
+</details>
+
+<details>
+<summary><strong>🧠 Engenharia assistida por IA</strong> · ferramentas de desenvolvimento e produtividade</summary>
+
+Utilizo Claude Code, Codex, Google Antigravity, Hermes e GitHub Copilot como apoio à implementação, refatoração, investigação de erros e produtividade. As sugestões são revisadas e validadas tecnicamente.
+
+</details>
+
+<div align="center">
+
+<sub>O painel é expansível: selecione uma área para ver o contexto, as tecnologias e os projetos relacionados. As estatísticas e linguagens são dados públicos do GitHub; não representam uma avaliação automática de proficiência.</sub>
 
 </div>
 
